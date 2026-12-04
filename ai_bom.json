@@ -1,0 +1,35 @@
+{
+  "system_name": "AI Customer Support Assistant",
+  "system_owner": "Example Organization",
+
+  "risk_level": "Moderate",
+
+  "model": {
+    "name": "GPT-Based LLM",
+    "vendor": "OpenAI"
+  },
+
+  "data_sources": [
+    {
+      "name": "FAQ Database",
+      "type": "Internal"
+    },
+    {
+      "name": "Product Catalog",
+      "type": "Internal"
+    }
+  ],
+
+  "security_controls": [
+    "Input Validation",
+    "Output Monitoring",
+    "Access Control",
+    "Audit Logging"
+  ],
+
+  "identified_threats": [
+    "Prompt Injection",
+    "Data Disclosure",
+    "Data Poisoning"
+  ]
+}
